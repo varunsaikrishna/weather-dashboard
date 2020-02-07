@@ -1,1 +1,1 @@
-docs: update README with setup instructions\ntest: add unit tests for api endpoints\nperf: optimize database queries for dashboard\n
+docs: update README with setup instructions\ntest: add unit tests for api endpoints\nperf: optimize database queries for dashboard\nfix: resolve null pointer exception in parser\n

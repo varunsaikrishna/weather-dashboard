@@ -1,1 +1,1 @@
-docs: update README with setup instructions\n
+docs: update README with setup instructions\ntest: add unit tests for api endpoints\n
